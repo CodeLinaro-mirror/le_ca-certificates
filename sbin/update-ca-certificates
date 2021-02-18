@@ -213,13 +213,15 @@ then
   echo "Running hooks in $HOOKSDIR..."
   VERBOSE_ARG=
   [ "$verbose" = 0 ] || VERBOSE_ARG="--verbose"
+  FRESH_ARG=
+  [ "$fresh" = 0 ] || FRESH_ARG="--fresh"
   # removed certificates must come after added certificates because the -d
   # option first adds *all* certificates and afterwards removes again
   # those explicitly disabled in ca-certificates.conf
   eval run-parts "$VERBOSE_ARG" --test -- "$HOOKSDIR" | while read -r hook
   do
     ( cat "$ADDED"
-      cat "$REMOVED" ) | "$hook" || echo "E: $hook exited with code $?."
+      cat "$REMOVED" ) | "$hook" $FRESH_ARG || echo "E: $hook exited with code $?."
   done
   echo "done."
 
