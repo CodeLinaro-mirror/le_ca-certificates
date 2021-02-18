@@ -49,8 +49,8 @@ existing machine store at /etc/ssl/certs.
 .PP
 Before terminating, \fBupdate-ca-certificates\fP invokes
 \fBrun-parts\fP on /etc/ca-certificates/update.d and calls each hook with
-a list of certificates: those added are prefixed with a +, those removed are
-prefixed with a -.
+a list of certificates that is provided on stdin: those added are prefixed
+with a +, those removed are prefixed with a -.
 .SH OPTIONS
 A summary of options is included below.
 .TP
