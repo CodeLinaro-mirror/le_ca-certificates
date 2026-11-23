@@ -1,3 +1,13 @@
+ca-certificates (20261123) UNRELEASED; urgency=medium
+
+  * Update Mozilla certificate authority bundle to version 2.92
+    The following certificate authorities were removed (-):
+    - "emSign Root CA - C1"
+    - "emSign ECC Root CA - C3"
+    - "emSign ECC Root CA - G3"
+
+ -- Julien Cristau <jcristau@debian.org>  Mon, 23 Nov 2026 16:22:24 +0100
+
 ca-certificates (20260816+nmu1) unstable; urgency=medium
 
   * Non-maintainer upload.
