@@ -1,4 +1,4 @@
-ca-certificates (20261123) UNRELEASED; urgency=medium
+ca-certificates (20261123) unstable; urgency=medium
 
   * Update Mozilla certificate authority bundle to version 2.92
     The following certificate authorities were removed (-):
@@ -8,7 +8,7 @@ ca-certificates (20261123) UNRELEASED; urgency=medium
   * Remove "emSign ECC Root CA - G3" and "Comodo AAA Services root" from
     the blacklist, they're no longer part of the Mozilla bundle.
 
- -- Julien Cristau <jcristau@debian.org>  Mon, 23 Nov 2026 16:22:24 +0100
+ -- Julien Cristau <jcristau@debian.org>  Mon, 23 Nov 2026 17:31:10 +0100
 
 ca-certificates (20260816+nmu1) unstable; urgency=medium
 
