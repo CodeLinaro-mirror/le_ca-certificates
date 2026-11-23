@@ -15,6 +15,6 @@ install:
 	done
 
 update:
-	wget -Ocertdata.txt https://hg.mozilla.org/releases/mozilla-release/raw-file/default/security/nss/lib/ckfw/builtins/certdata.txt
-	wget -Onssckbi.h https://hg.mozilla.org/releases/mozilla-release/raw-file/default/security/nss/lib/ckfw/builtins/nssckbi.h
+	wget -Ocertdata.txt https://github.com/mozilla-firefox/firefox/raw/refs/heads//release/security/nss/lib/ckfw/builtins/certdata.txt
+	wget -Onssckbi.h https://github.com/mozilla-firefox/firefox/raw/refs/heads//release/security/nss/lib/ckfw/builtins/nssckbi.h
 	false
