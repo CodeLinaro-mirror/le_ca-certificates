@@ -130,7 +130,7 @@ EOF
 	# Always do a fresh run so hooks get --fresh and can resync from
 	# scratch: hook consumers (e.g. the Java keystore from
 	# ca-certificates-java) may have missed updates, e.g. because
-	# versions before 20261124 skipped the hooks here (#1069251).
+	# versions before 20261130 skipped the hooks here (#1069251).
 	update-ca-certificates --fresh
     ;;
 
